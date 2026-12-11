@@ -1,0 +1,403 @@
+status: exited
+stdout file: /figaro/tool-output/bash/9/stdout (56560 bytes)
+stderr file: /figaro/tool-output/bash/9/stderr (0 bytes)
+exit code: 2
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+src/app/components/BibliographyAuthorPage.tsx(311,47): error TS2322: Type '{ className: string; style: any; }' is not assignable to type 'IntrinsicAttributes & { className?: string | undefined; }'.
+  Property 'style' does not exist on type 'IntrinsicAttributes & { className?: string | undefined; }'.
+src/app/components/ChapterEditor.tsx(166,9): error TS18048: 'v.url' is possibly 'undefined'.
+src/app/components/ChapterEditor.tsx(167,77): error TS18048: 'v.url' is possibly 'undefined'.
+src/app/components/ChapterEditor.tsx(2391,44): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/components/ChapterEditor.tsx(2391,66): error TS7006: Parameter 'st' implicitly has an 'any' type.
+src/app/components/ChapterEditor.tsx(2394,24): error TS2532: Object is possibly 'undefined'.
+src/app/components/ChapterEditor.tsx(2394,40): error TS2532: Object is possibly 'undefined'.
+src/app/components/ChapterEditor.tsx(2599,54): error TS7006: Parameter 'o' implicitly has an 'any' type.
+src/app/components/ChapterEditor.tsx(2599,57): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/app/components/ChapterEditor.tsx(2621,57): error TS7006: Parameter 'o' implicitly has an 'any' type.
+src/app/components/ChapterEditor.tsx(2621,60): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/app/components/EnginePage.tsx(474,11): error TS2552: Cannot find name 'EngineChatStage'. Did you mean 'EngineStage'?
+src/app/components/EnginePage.tsx(4330,28): error TS2551: Property 'phase2aReport' does not exist on type 'OutlineCurriculumHistoryEntry | ChatMessage'. Did you mean 'phase2bReport'?
+  Property 'phase2aReport' does not exist on type 'OutlineCurriculumHistoryEntry'.
+src/app/components/EnginePage.tsx(4330,49): error TS2551: Property 'phase2aReport' does not exist on type 'OutlineCurriculumHistoryEntry | ChatMessage'. Did you mean 'phase2bReport'?
+  Property 'phase2aReport' does not exist on type 'OutlineCurriculumHistoryEntry'.
+src/app/components/EnginePage.tsx(4330,93): error TS2551: Property 'phase2aReport' does not exist on type 'OutlineCurriculumHistoryEntry | ChatMessage'. Did you mean 'phase2bReport'?
+  Property 'phase2aReport' does not exist on type 'OutlineCurriculumHistoryEntry'.
+src/app/components/EnginePage.tsx(4337,39): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/components/EnginePage.tsx(4342,21): error TS7006: Parameter 'sd' implicitly has an 'any' type.
+src/app/components/EnginePage.tsx(4342,25): error TS7006: Parameter 'uIdx' implicitly has an 'any' type.
+src/app/components/EnginePage.tsx(4345,39): error TS7006: Parameter 'sec' implicitly has an 'any' type.
+src/app/components/EnginePage.tsx(4347,45): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/components/EnginePage.tsx(4351,37): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/app/components/EnginePage.tsx(4351,40): error TS7006: Parameter 'cIdx' implicitly has an 'any' type.
+src/app/components/EnginePage.tsx(4379,41): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/components/EnginePage.tsx(6514,51): error TS2339: Property 'unit' does not exist on type 'OutlineUnit'.
+src/app/components/EnginePage.tsx(6519,38): error TS2339: Property 'id' does not exist on type 'OutlineUnit'.
+src/app/components/EnginePage.tsx(7066,13): error TS2345: Argument of type 'number' is not assignable to parameter of type 'Timeout'.
+src/app/components/EnginePage.tsx(7068,61): error TS2345: Argument of type '"Segmenting"' is not assignable to parameter of type 'SetStateAction<"Mapping Content" | "Refining Content" | "Generating Comment">'.
+src/app/components/EnginePage.tsx(7591,13): error TS2345: Argument of type 'number' is not assignable to parameter of type 'Timeout'.
+src/app/components/EnginePage.tsx(8423,3): error TS2322: Type '(text: string, excludeUserMessageId?: string, reusePhase4MessageId?: string, outlineTaskRetry?: { phase: 4 | 5; reportMessageId: string; unitId: string; unitTitle: string; taskKey: string; chapterId: string; topicId: string; segmentId?: string; }, retryErrorMessageId?: string, outlineReportFeedback?: OutlineReportFe...' is not assignable to type '(text: string, excludeUserMessageId?: string | undefined) => Promise<void>'.
+  Type 'Promise<boolean | undefined>' is not assignable to type 'Promise<void>'.
+    Type 'boolean | undefined' is not assignable to type 'void'.
+      Type 'boolean' is not assignable to type 'void'.
+src/app/components/EnginePage.tsx(8687,39): error TS2367: This comparison appears to be unintentional because the types '"pending" | "cancelled" | "superseded" | "confirmed"' and '"completed"' have no overlap.
+src/app/components/EnginePage.tsx(9166,121): error TS2339: Property 'id' does not exist on type 'OutlineChapter'.
+src/app/components/EnginePage.tsx(13471,70): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/app/components/EnginePage.tsx(16434,96): error TS2367: This comparison appears to be unintentional because the types '"ready"' and '"loading"' have no overlap.
+src/app/components/EnginePage.tsx(16434,153): error TS2367: This comparison appears to be unintentional because the types '"ready"' and '"error"' have no overlap.
+src/app/components/EnginePage.tsx(16542,15): error TS2322: Type '{ proposalId: string; targetId: string; revision: string; stage: "Practice" | "Quiz" | "Present" | "Lesson" | "Outline" | "Resource"; chapter: string; context: { className: string; subject: string; chapter: string; segments: string[]; parts?: string[] | undefined; }; before: unknown; after: unknown; report: { ...; }...' is not assignable to type 'DemoReview'.
+  Type '{ proposalId: string; targetId: string; revision: string; stage: "Practice" | "Quiz" | "Present" | "Lesson" | "Outline" | "Resource"; chapter: string; context: { className: string; subject: string; chapter: string; segments: string[]; parts?: string[] | undefined; }; before: unknown; after: unknown; report: { ...; }...' is not assignable to type 'Omit<{ context: ReviewContext; report: { summary: string[]; changes: { title: string; description: string; reason: string; action: "updated" | "added" | "removed"; path: (string | number)[]; }[]; warnings: string[]; }; ... 4 more ...; target: string; }, "context" | "report">'.
+    Types of property 'target' are incompatible.
+      Type 'string | undefined' is not assignable to type 'string'.
+        Type 'undefined' is not assignable to type 'string'.
+src/app/components/EnginePage.tsx(16634,15): error TS2322: Type 'Dispatch<SetStateAction<PreviewTab>>' is not assignable to type '(t: "code" | "files" | "preview") => void'.
+  Types of parameters 'value' and 't' are incompatible.
+    Type '"code" | "files" | "preview"' is not assignable to type 'SetStateAction<PreviewTab>'.
+      Type '"files"' is not assignable to type 'SetStateAction<PreviewTab>'.
+src/app/components/PracticeDetail.tsx(347,11): error TS2322: Type 'string | null' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+src/app/components/QuestionPreviewPage.tsx(41,49): error TS7006: Parameter 'o' implicitly has an 'any' type.
+src/app/components/QuizBankPage.tsx(346,11): error TS2322: Type 'string | null' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+src/app/components/ResourceDetail.tsx(1019,20): error TS2783: 'description' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1019,37): error TS2783: 'constraints' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1019,54): error TS2783: 'outcome' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1019,67): error TS2783: 'howTo' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1038,16): error TS2783: 'description' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1038,33): error TS2783: 'constraints' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1038,50): error TS2783: 'outcome' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1038,63): error TS2783: 'howTo' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1220,7): error TS2322: Type 'string | InstructionPayloadJson' is not assignable to type 'string'.
+  Type 'InstructionPayloadJson' is not assignable to type 'string'.
+src/app/components/ResourceDetail.tsx(1997,56): error TS2783: 'description' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1997,73): error TS2783: 'constraints' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1997,90): error TS2783: 'outcome' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(1997,103): error TS2783: 'howTo' is specified more than once, so this usage will be overwritten.
+src/app/components/ResourceDetail.tsx(2075,19): error TS2322: Type 'string[]' is not assignable to type 'string'.
+src/app/components/ResourceDetail.tsx(2339,116): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.
+src/app/components/ResourceDetail.tsx(3135,40): error TS2304: Cannot find name 'CartridgeProps'.
+src/app/components/ResourceDetail.tsx(3185,30): error TS7006: Parameter 'updated' implicitly has an 'any' type.
+src/app/components/ResourceFieldsEditor.tsx(26,14): error TS7006: Parameter 'previous' implicitly has an 'any' type.
+src/app/components/ResourceFieldsEditor.tsx(35,14): error TS7006: Parameter 'previous' implicitly has an 'any' type.
+src/app/components/TopicListPage.tsx(664,31): error TS2339: Property 'totalSeconds' does not exist on type 'never'.
+src/app/components/cartridges/StepWiseCartridge.tsx(3122,93): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/app/components/engine/AiReviewPanel.tsx(355,85): error TS7006: Parameter 'issue' implicitly has an 'any' type.
+src/app/components/engine/AiReviewPanel.tsx(355,92): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/app/components/engine/CollectionPanel.tsx(890,113): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(o: {}): string[]', gave the following error.
+    Argument of type 'unknown' is not assignable to parameter of type '{}'.
+  Overload 2 of 2, '(o: object): string[]', gave the following error.
+    Argument of type 'unknown' is not assignable to parameter of type 'object'.
+src/app/components/engine/CollectionPanel.tsx(1164,51): error TS2367: This comparison appears to be unintentional because the types '"Practice" | "Quiz"' and '"Resource"' have no overlap.
+src/app/components/engine/CollectionPanel.tsx(1178,30): error TS2367: This comparison appears to be unintentional because the types '"Practice" | "Quiz"' and '"Resource"' have no overlap.
+src/app/components/engine/contentJson.tsx(141,47): error TS18046: 'v' is of type 'unknown'.
+src/app/components/engine/contentJson.tsx(141,112): error TS18046: 'v' is of type 'unknown'.
+src/app/components/engine/contentJson.tsx(513,80): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"R"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,102): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"S"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,120): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"V"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,138): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"E"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,156): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"D"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,174): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"A"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,192): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"O"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,210): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"N"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,260): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"R"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,291): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"P"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,330): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"S"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,365): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"V"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,401): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"E"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,437): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"D"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,507): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"A"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,548): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"O"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,586): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"N"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,641): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"O"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,672): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"A"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,705): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"V"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,723): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"E"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,741): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"D"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,759): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"N"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,794): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"P"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,829): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"S"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,893): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"O"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,927): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"A"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,961): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"V"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,979): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"E"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,997): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"D"' have no overlap.
+src/app/components/engine/contentJson.tsx(513,1015): error TS2367: This comparison appears to be unintentional because the types '"Q" | "T"' and '"N"' have no overlap.
+src/app/components/engine/contentJson.tsx(579,112): error TS2322: Type 'string | null | undefined' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+src/app/components/engine/contentJson.tsx(870,25): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/app/components/engine/jsonView.tsx(93,30): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/app/supabase/functions/aura-generate-audio/index.ts(1,30): error TS2307: Cannot find module 'npm:@supabase/supabase-js@2' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-audio/index.ts(16,20): error TS2307: Cannot find module 'npm:openai@4' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-audio/index.ts(101,33): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-audio/index.ts(101,64): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-audio/index.ts(119,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-audio/index.ts(119,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+src/app/supabase/functions/aura-generate-audio/index.ts(141,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-audio/index.ts(142,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-audio/index.ts(143,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-audio/index.ts(144,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-audio/index.ts(145,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-bibliography/index.ts(10,30): error TS2307: Cannot find module 'jsr:@supabase/supabase-js@2' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-bibliography/index.ts(11,23): error TS2307: Cannot find module 'npm:@anthropic-ai/sdk@0.39.0' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-bibliography/index.ts(76,33): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-bibliography/index.ts(76,64): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-bibliography/index.ts(92,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-bibliography/index.ts(92,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+src/app/supabase/functions/aura-generate-bibliography/index.ts(149,20): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-bibliography/index.ts(161,15): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/supabase/functions/aura-generate-bibliography/index.ts(162,12): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/supabase/functions/aura-generate-chapter-ai/index.ts(13,30): error TS2307: Cannot find module 'jsr:@supabase/supabase-js@2' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-chapter-ai/index.ts(14,29): error TS2307: Cannot find module 'npm:@google/genai@1' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-chapter-ai/index.ts(131,33): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-chapter-ai/index.ts(131,64): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-chapter-ai/index.ts(147,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-chapter-ai/index.ts(147,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+src/app/supabase/functions/aura-generate-lesson-content/index.ts(10,30): error TS2307: Cannot find module 'jsr:@supabase/supabase-js@2' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-lesson-content/index.ts(11,29): error TS2307: Cannot find module 'npm:@google/genai@1' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-lesson-content/index.ts(173,33): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-lesson-content/index.ts(173,64): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-lesson-content/index.ts(189,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-lesson-content/index.ts(189,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+src/app/supabase/functions/aura-generate-lesson-content/index.ts(214,19): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-lesson-content/index.ts(218,25): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-lesson-script/index.ts(9,30): error TS2307: Cannot find module 'jsr:@supabase/supabase-js@2' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-lesson-script/index.ts(10,29): error TS2307: Cannot find module 'npm:@google/genai@1' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-lesson-script/index.ts(118,33): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-lesson-script/index.ts(118,64): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-lesson-script/index.ts(134,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-lesson-script/index.ts(134,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+src/app/supabase/functions/aura-generate-lesson-script/index.ts(162,19): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-lesson-script/index.ts(166,25): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-practice-questions/index.ts(9,30): error TS2307: Cannot find module 'jsr:@supabase/supabase-js@2' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-practice-questions/index.ts(10,29): error TS2307: Cannot find module 'npm:@google/genai@1' or its corresponding type declarations.
+src/app/supabase/functions/aura-generate-practice-questions/index.ts(223,33): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-practice-questions/index.ts(223,64): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-practice-questions/index.ts(239,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-practice-questions/index.ts(239,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+src/app/supabase/functions/aura-generate-practice-questions/index.ts(259,19): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-generate-practice-questions/index.ts(263,25): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(21,30): error TS2307: Cannot find module 'jsr:@supabase/supabase-js@2' or its corresponding type declarations.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(37,3): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(38,3): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(58,5): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type 'Uint8Array<ArrayBufferLike>' is not assignable to parameter of type 'BufferSource'.
+      Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'ArrayBufferView<ArrayBuffer>'.
+        Types of property 'buffer' are incompatible.
+          Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+            Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+              Types of property '[Symbol.toStringTag]' are incompatible.
+                Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(78,21): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(79,23): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(80,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(134,22): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(135,25): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(331,17): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/aura-parse-bibliography/index.ts(335,42): error TS23
+
+[truncated: omitted lines 194-240 (5430 bytes, bytes 25566-30995)]
+
+7006: Parameter 'a' implicitly has an 'any' type.
+src/app/supabase/functions/make-server/index.tsx(274,39): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/supabase/functions/make-server/index.tsx(279,44): error TS18046: 'e' is of type 'unknown'.
+src/app/supabase/functions/make-server/index.tsx(283,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/make-server/kv_store.tsx(19,30): error TS2307: Cannot find module 'jsr:@supabase/supabase-js@2.49.8' or its corresponding type declarations.
+src/app/supabase/functions/make-server/kv_store.tsx(22,3): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/make-server/kv_store.tsx(23,3): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/make-server/kv_store.tsx(85,38): error TS7006: Parameter 'd' implicitly has an 'any' type.
+src/app/supabase/functions/make-server/kv_store.tsx(109,21): error TS7006: Parameter 'd' implicitly has an 'any' type.
+src/app/supabase/functions/r2-delete/index.ts(12,7): error TS2451: Cannot redeclare block-scoped variable 'cors'.
+src/app/supabase/functions/r2-delete/index.ts(18,7): error TS2451: Cannot redeclare block-scoped variable 'jsonResp'.
+src/app/supabase/functions/r2-delete/index.ts(21,7): error TS2451: Cannot redeclare block-scoped variable 'ACCOUNT_ID'.
+src/app/supabase/functions/r2-delete/index.ts(21,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-delete/index.ts(22,7): error TS2451: Cannot redeclare block-scoped variable 'ACCESS_KEY_ID'.
+src/app/supabase/functions/r2-delete/index.ts(22,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-delete/index.ts(23,7): error TS2451: Cannot redeclare block-scoped variable 'SECRET_ACCESS_KEY'.
+src/app/supabase/functions/r2-delete/index.ts(23,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-delete/index.ts(24,7): error TS2451: Cannot redeclare block-scoped variable 'BUCKET_NAME'.
+src/app/supabase/functions/r2-delete/index.ts(24,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-delete/index.ts(26,7): error TS2451: Cannot redeclare block-scoped variable 'REGION'.
+src/app/supabase/functions/r2-delete/index.ts(27,7): error TS2451: Cannot redeclare block-scoped variable 'SERVICE'.
+src/app/supabase/functions/r2-delete/index.ts(28,7): error TS2451: Cannot redeclare block-scoped variable 'enc'.
+src/app/supabase/functions/r2-delete/index.ts(30,10): error TS2393: Duplicate function implementation.
+src/app/supabase/functions/r2-delete/index.ts(33,16): error TS2393: Duplicate function implementation.
+src/app/supabase/functions/r2-delete/index.ts(36,16): error TS2393: Duplicate function implementation.
+src/app/supabase/functions/r2-delete/index.ts(39,5): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type 'Uint8Array<ArrayBufferLike>' is not assignable to parameter of type 'BufferSource'.
+      Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'ArrayBufferView<ArrayBuffer>'.
+        Types of property 'buffer' are incompatible.
+          Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+            Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+              Types of property '[Symbol.toStringTag]' are incompatible.
+                Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+src/app/supabase/functions/r2-delete/index.ts(46,10): error TS2393: Duplicate function implementation.
+src/app/supabase/functions/r2-delete/index.ts(115,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-delete/index.ts(115,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+src/app/supabase/functions/r2-upload-url/index.ts(20,7): error TS2451: Cannot redeclare block-scoped variable 'cors'.
+src/app/supabase/functions/r2-upload-url/index.ts(26,7): error TS2451: Cannot redeclare block-scoped variable 'jsonResp'.
+src/app/supabase/functions/r2-upload-url/index.ts(29,7): error TS2451: Cannot redeclare block-scoped variable 'ACCOUNT_ID'.
+src/app/supabase/functions/r2-upload-url/index.ts(29,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-upload-url/index.ts(30,7): error TS2451: Cannot redeclare block-scoped variable 'ACCESS_KEY_ID'.
+src/app/supabase/functions/r2-upload-url/index.ts(30,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-upload-url/index.ts(31,7): error TS2451: Cannot redeclare block-scoped variable 'SECRET_ACCESS_KEY'.
+src/app/supabase/functions/r2-upload-url/index.ts(31,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-upload-url/index.ts(32,7): error TS2451: Cannot redeclare block-scoped variable 'BUCKET_NAME'.
+src/app/supabase/functions/r2-upload-url/index.ts(32,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-upload-url/index.ts(33,27): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-upload-url/index.ts(35,7): error TS2451: Cannot redeclare block-scoped variable 'REGION'.
+src/app/supabase/functions/r2-upload-url/index.ts(36,7): error TS2451: Cannot redeclare block-scoped variable 'SERVICE'.
+src/app/supabase/functions/r2-upload-url/index.ts(38,7): error TS2451: Cannot redeclare block-scoped variable 'enc'.
+src/app/supabase/functions/r2-upload-url/index.ts(40,10): error TS2393: Duplicate function implementation.
+src/app/supabase/functions/r2-upload-url/index.ts(44,16): error TS2393: Duplicate function implementation.
+src/app/supabase/functions/r2-upload-url/index.ts(48,16): error TS2393: Duplicate function implementation.
+src/app/supabase/functions/r2-upload-url/index.ts(51,5): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type 'Uint8Array<ArrayBufferLike>' is not assignable to parameter of type 'BufferSource'.
+      Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'ArrayBufferView<ArrayBuffer>'.
+        Types of property 'buffer' are incompatible.
+          Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+            Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+              Types of property '[Symbol.toStringTag]' are incompatible.
+                Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+src/app/supabase/functions/r2-upload-url/index.ts(60,10): error TS2393: Duplicate function implementation.
+src/app/supabase/functions/r2-upload-url/index.ts(121,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/r2-upload-url/index.ts(121,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+src/app/supabase/functions/schedule-rollover/index.ts(10,30): error TS2307: Cannot find module 'jsr:@supabase/supabase-js@2' or its corresponding type declarations.
+src/app/supabase/functions/schedule-rollover/index.ts(13,3): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/schedule-rollover/index.ts(14,3): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/schedule-rollover/index.ts(68,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/schedule-rollover/index.ts(68,19): error TS7006: Parameter 'req' implicitly has an 'any' type.
+src/app/supabase/functions/server/index.tsx(1,22): error TS2307: Cannot find module 'npm:hono' or its corresponding type declarations.
+src/app/supabase/functions/server/index.tsx(2,22): error TS2307: Cannot find module 'npm:hono/cors' or its corresponding type declarations.
+src/app/supabase/functions/server/index.tsx(3,24): error TS2307: Cannot find module 'npm:hono/logger' or its corresponding type declarations.
+src/app/supabase/functions/server/index.tsx(23,42): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/app/supabase/functions/server/index.tsx(38,55): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/app/supabase/functions/server/index.tsx(68,44): error TS18046: 'e' is of type 'unknown'.
+src/app/supabase/functions/server/index.tsx(73,57): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/app/supabase/functions/server/index.tsx(94,44): error TS18046: 'e' is of type 'unknown'.
+src/app/supabase/functions/server/index.tsx(99,56): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/app/supabase/functions/server/index.tsx(193,15): error TS7034: Variable 'weeklyValues' implicitly has type 'any[]' in some locations where its type cannot be determined.
+src/app/supabase/functions/server/index.tsx(221,27): error TS7005: Variable 'weeklyValues' implicitly has an 'any[]' type.
+src/app/supabase/functions/server/index.tsx(222,16): error TS7005: Variable 'weeklyValues' implicitly has an 'any[]' type.
+src/app/supabase/functions/server/index.tsx(233,45): error TS18048: 'datePart' is possibly 'undefined'.
+src/app/supabase/functions/server/index.tsx(274,36): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/supabase/functions/server/index.tsx(274,39): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/supabase/functions/server/index.tsx(279,44): error TS18046: 'e' is of type 'unknown'.
+src/app/supabase/functions/server/index.tsx(283,1): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/server/kv_store.tsx(19,30): error TS2307: Cannot find module 'jsr:@supabase/supabase-js@2.49.8' or its corresponding type declarations.
+src/app/supabase/functions/server/kv_store.tsx(22,3): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/server/kv_store.tsx(23,3): error TS2304: Cannot find name 'Deno'.
+src/app/supabase/functions/server/kv_store.tsx(85,38): error TS7006: Parameter 'd' implicitly has an 'any' type.
+src/app/supabase/functions/server/kv_store.tsx(109,21): error TS7006: Parameter 'd' implicitly has an 'any' type.
+src/app/utils/progressStore.ts(56,26): error TS2339: Property 'recentScores' does not exist on type 'never'.
+src/app/utils/progressStore.ts(59,33): error TS2339: Property 'recentScores' does not exist on type 'never'.
+src/app/utils/progressStore.ts(81,26): error TS2339: Property 'recentScores' does not exist on type 'never'.
+src/app/utils/progressStore.ts(86,35): error TS2339: Property 'recentScores' does not exist on type 'never'.
+src/app/utils/videoCheckpointImport.ts(15,63): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/app/utils/videoCheckpointImport.ts(23,16): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/engineChatAttachments.ts(348,22): error TS2345: Argument of type 'Uint8Array<ArrayBufferLike>' is not assignable to parameter of type 'BufferSource | undefined'.
+  Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'ArrayBufferView<ArrayBuffer>'.
+    Types of property 'buffer' are incompatible.
+      Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+        Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+          Types of property '[Symbol.toStringTag]' are incompatible.
+            Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+src/utils/engineChatAttachments.ts(451,45): error TS2322: Type 'Uint8Array<ArrayBuffer>' is not assignable to type 'ArrayBuffer'.
+  Types of property '[Symbol.toStringTag]' are incompatible.
+    Type '"Uint8Array"' is not assignable to type '"ArrayBuffer"'.
+src/utils/engineChats.ts(462,32): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/utils/engineChats.ts(503,97): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/utils/engineChats.ts(506,91): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/utils/engineChats.ts(509,94): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/utils/engineChats.ts(515,88): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/utils/engineRequestHandler.ts(1015,39): error TS2339: Property 'text' does not exist on type 'OutlineLineageHistoryEntry'.
+src/utils/engineRequestHandler.ts(4149,21): error TS2339: Property 'domainTitle' does not exist on type 'never'.
+src/utils/engineRequestHandler.ts(4150,65): error TS2339: Property 'domainTitle' does not exist on type 'never'.
+src/utils/engineRequestHandler.ts(4152,21): error TS2339: Property 'domainTitle' does not exist on type 'never'.
+src/utils/engineRequestHandler.ts(4153,65): error TS2339: Property 'domainTitle' does not exist on type 'never'.
+src/utils/engineRequestHandler.ts(4178,21): error TS2339: Property 'unitTitle' does not exist on type 'never'.
+src/utils/engineRequestHandler.ts(4179,21): error TS2339: Property 'unitTitle' does not exist on type 'never'.
+src/utils/engineRequestHandler.ts(4180,21): error TS2339: Property 'unitTitle' does not exist on type 'never'.
+src/utils/engineRequestHandler.ts(4181,22): error TS2339: Property 'unitTitle' does not exist on type 'never'.
+src/utils/engineRequestHandler.ts(4278,5): error TS2345: Argument of type 'readonly { role: string; text?: string | undefined; phase1Domains?: EngineOutlinePhase1DomainReport[] | null | undefined; phase2aReport?: EngineOutlinePhase2AReport | null | undefined; phase2bReport?: EngineOutlinePhase2BReport | ... 1 more ... | undefined; phase2Units?: EngineOutlinePhase2BReport[] | ... 1 more ......' is not assignable to parameter of type 'readonly OutlineLineageHistoryEntry[]'.
+  Type '{ role: string; text?: string | undefined; phase1Domains?: EngineOutlinePhase1DomainReport[] | null | undefined; phase2aReport?: EngineOutlinePhase2AReport | null | undefined; phase2bReport?: EngineOutlinePhase2BReport | ... 1 more ... | undefined; phase2Units?: EngineOutlinePhase2BReport[] | ... 1 more ... | undefi...' is not assignable to type 'OutlineLineageHistoryEntry'.
+    Types of property 'phase1Domains' are incompatible.
+      Type 'EngineOutlinePhase1DomainReport[] | null | undefined' is not assignable to type 'readonly unknown[] | undefined'.
+        Type 'null' is not assignable to type 'readonly unknown[] | undefined'.
+src/utils/engineRequestHandler.ts(4288,5): error TS2345: Argument of type 'readonly { role: string; text: string; phase1Domains?: EngineOutlinePhase1DomainReport[] | null | undefined; }[]' is not assignable to parameter of type 'readonly { role: string; text: string; phase1Domains?: EngineOutlinePhase1DomainReport[] | undefined; }[]'.
+  Type '{ role: string; text: string; phase1Domains?: EngineOutlinePhase1DomainReport[] | null | undefined; }' is not assignable to type '{ role: string; text: string; phase1Domains?: EngineOutlinePhase1DomainReport[] | undefined; }'.
+    Types of property 'phase1Domains' are incompatible.
+      Type 'EngineOutlinePhase1DomainReport[] | null | undefined' is not assignable to type 'EngineOutlinePhase1DomainReport[] | undefined'.
+        Type 'null' is not assignable to type 'EngineOutlinePhase1DomainReport[] | undefined'.
+src/utils/engineReview.ts(80,56): error TS7006: Parameter 'issue' implicitly has an 'any' type.
+src/utils/engineReviewLifecycle.ts(32,101): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/engineReviewLifecycle.ts(166,64): error TS7006: Parameter 'issue' implicitly has an 'any' type.
+src/utils/outlineCurriculum.ts(281,54): error TS2339: Property 'trim' does not exist on type 'never'.
+src/utils/outlineCurriculum.ts(282,22): error TS2339: Property 'trim' does not exist on type 'never'.
+src/utils/outlineCurriculum.ts(1179,9): error TS2345: Argument of type 'OutlineReportRow | null | undefined' is not assignable to parameter of type 'OutlineReportRow | null'.
+  Type 'undefined' is not assignable to type 'OutlineReportRow | null'.
+src/utils/outlineCurriculum.ts(1184,9): error TS2345: Argument of type 'OutlineReportRow | null | undefined' is not assignable to parameter of type 'OutlineReportRow | null'.
+  Type 'undefined' is not assignable to type 'OutlineReportRow | null'.
+src/utils/outlineCurriculum.ts(1189,9): error TS2345: Argument of type 'OutlineReportRow | null | undefined' is not assignable to parameter of type 'OutlineReportRow | null'.
+  Type 'undefined' is not assignable to type 'OutlineReportRow | null'.
+src/utils/outlineCurriculum.ts(1320,11): error TS2304: Cannot find name 'OutlineBlueprintStatus'.
+src/utils/outlineCurriculum.ts(1840,30): error TS2352: Conversion of type 'OutlineReportPayload' to type 'EngineOutlinePhase3Report' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Record<string, unknown>' is missing the following properties from type 'EngineOutlinePhase3Report': unitId, unitTitle, summary, chapters
+src/utils/outlineCurriculum.ts(1841,20): error TS2352: Conversion of type 'OutlineReportPayload' to type 'EngineOutlinePhase3Report' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Record<string, unknown>' is missing the following properties from type 'EngineOutlinePhase3Report': unitId, unitTitle, summary, chapters
+src/utils/outlineCurriculum.ts(1850,30): error TS2352: Conversion of type 'OutlineReportPayload' to type 'EngineOutlinePhase4Report' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Record<string, unknown>' is missing the following properties from type 'EngineOutlinePhase4Report': unitId, unitTitle, summary, chapters
+src/utils/outlineCurriculum.ts(1851,20): error TS2352: Conversion of type 'OutlineReportPayload' to type 'EngineOutlinePhase4Report' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Record<string, unknown>' is missing the following properties from type 'EngineOutlinePhase4Report': unitId, unitTitle, summary, chapters
+src/utils/outlineCurriculum.ts(1862,30): error TS2352: Conversion of type 'OutlineReportPayload' to type 'EngineOutlinePhase5Report' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Record<string, unknown>' is missing the following properties from type 'EngineOutlinePhase5Report': unitId, unitTitle, summary, chapters
+src/utils/outlineCurriculum.ts(1863,20): error TS2352: Conversion of type 'OutlineReportPayload' to type 'EngineOutlinePhase5Report' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Record<string, unknown>' is missing the following properties from type 'EngineOutlinePhase5Report': unitId, unitTitle, summary, chapters
+src/utils/outlineCurriculum.ts(2093,13): error TS2322: Type 'OutlineReportRow | null' is not assignable to type 'OutlineReportRow | undefined'.
+  Type 'null' is not assignable to type 'OutlineReportRow | undefined'.
+src/utils/outlineCurriculum.ts(2143,13): error TS2322: Type 'OutlineReportRow | null' is not assignable to type 'OutlineReportRow | undefined'.
+  Type 'null' is not assignable to type 'OutlineReportRow | undefined'.
+src/utils/outlineCurriculum.ts(2192,13): error TS2322: Type 'OutlineReportRow | null' is not assignable to type 'OutlineReportRow | undefined'.
+  Type 'null' is not assignable to type 'OutlineReportRow | undefined'.
+src/utils/outlineCurriculum.ts(2246,13): error TS2322: Type 'OutlineReportRow | null' is not assignable to type 'OutlineReportRow | undefined'.
+  Type 'null' is not assignable to type 'OutlineReportRow | undefined'.
+src/utils/outlineCurriculum.ts(2299,13): error TS2322: Type 'OutlineReportRow | null' is not assignable to type 'OutlineReportRow | undefined'.
+  Type 'null' is not assignable to type 'OutlineReportRow | undefined'.
+src/utils/outlineCurriculum.ts(2445,23): error TS2304: Cannot find name 'OutlineBlueprintStatus'.
+src/utils/outlineCurriculum.ts(2468,9): error TS2740: Type '{ id: string; subject_id: string; source_id: string; domain_id: string; unit_id: null; workflow_id: null; phase: 1; report_kind: "domain"; report_revision: number; report: Record<string, unknown>; report_hash: string; status: "approved" | "rejected"; }' is missing the following properties from type 'OutlineReportRow': parent_report_id, supersedes_report_id, proposal_id, generated_at, and 7 more.
+src/utils/outlineCurriculum.ts(2510,9): error TS2740: Type '{ id: string; subject_id: string; source_id: string; domain_id: string; unit_id: null; workflow_id: null; phase: 2; report_kind: "phase_2a"; report_revision: number; report: Record<string, unknown>; report_hash: string; status: "approved" | "rejected"; }' is missing the following properties from type 'OutlineReportRow': parent_report_id, supersedes_report_id, proposal_id, generated_at, and 7 more.
+src/utils/outlineCurriculum.ts(2541,25): error TS2304: Cannot find name 'OutlineBlueprintStatus'.
+src/utils/outlineCurriculum.ts(2564,11): error TS2740: Type '{ id: string; subject_id: string; source_id: string; domain_id: null; unit_id: string; workflow_id: null; phase: 2; report_kind: "unit"; report_revision: number; report: Record<string, unknown>; report_hash: string; status: "approved" | "rejected"; }' is missing the following properties from type 'OutlineReportRow': parent_report_id, supersedes_report_id, proposal_id, generated_at, and 7 more.
+src/utils/outlineSchema.ts(88,27): error TS2352: Conversion of type '{ readonly content: readonly []; readonly question: readonly []; }' to type '{ content: string[]; question: string[]; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Types of property 'content' are incompatible.
+    The type 'readonly []' is 'readonly' and cannot be assigned to the mutable type 'string[]'.
+src/utils/resourceCheckpointSchema.ts(7,82): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/resourceCheckpointSchema.ts(19,17): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/resourceCheckpointSchema.ts(25,15): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/resourceCheckpointSchema.ts(27,14): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/resourceCheckpointSchema.ts(50,16): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/resourceCheckpointSchema.ts(50,35): error TS2862: Type 'T & Record<string, any>' is generic and can only be indexed for reading.
+src/utils/resourceCheckpointSchema.ts(52,60): error TS2339: Property 'step_by_step_understanding' does not exist on type 'T & Record<string, any>'.
+src/utils/stepwisePdfExport.ts(385,13): error TS7006: Parameter 'k' implicitly has an 'any' type.
+src/utils/stepwisePdfExport.ts(1198,44): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/stepwisePdfExport.ts(1199,40): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/stepwisePdfExport.ts(1200,38): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/stepwisePdfExport.ts(1201,42): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/stepwiseSchema.ts(14,82): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/stepwiseSchema.ts(39,23): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/stepwiseSchema.ts(40,22): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+src/utils/stepwiseSchema.ts(50,17): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+vite.figma.config.ts(86,51): error TS2349: This expression is not callable.
+  Type 'never' has no call signatures.
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.

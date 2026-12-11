@@ -1,0 +1,153 @@
+import {
+  PHASE1_CARD_SECTIONS_RULE,
+  PHASE1_CARD_SUMMARY_RULE,
+  PHASE2_CURRICULUM_STRUCTURE_BLOCK,
+  PHASE2_INDENTED_HIERARCHY_RULE,
+  PHASE2_STRUCTURAL_BOUNDARY_RULE,
+  OUTLINE_EXAMPLE_REFERENCE_RULE,
+  detectPhase2OptionMode,
+  formatActiveTextbookLabel,
+  formatSubjectAndGradeContextLine,
+  type Phase2PromptContext,
+} from '../../../Framework/shared';
+import { buildPhase2SelectedOptionRule } from '../../../Framework/selectedOptionRules';
+
+export function buildPhase2EmptyPrompt(context: Phase2PromptContext): string {
+  const status = context.targetSnapshot?.outlineSourceStatus;
+  const syllabusList =
+    status?.uploadedSyllabusNames && status.uploadedSyllabusNames.length > 0
+      ? status.uploadedSyllabusNames.join(', ')
+      : 'Uploaded Official Syllabus';
+  const activeTextbookLabel = formatActiveTextbookLabel(status);
+  const focusedDomainTitle =
+    context.focusedUnitTitle?.trim() ||
+    context.approvedDomain?.title?.trim() ||
+    status?.focusedDomainTitle?.trim() ||
+    '';
+  const focusedDomainNote = focusedDomainTitle
+    ? `Selected Domain: "${focusedDomainTitle}"`
+    : 'Selected Domain: Use the approved Domain from Phase 1.';
+  const optionMode =
+    context.optionMode ??
+    status?.phase2OptionMode ??
+    detectPhase2OptionMode(context.userPrompt ?? status?.userPrompt);
+
+  return [
+    '[BLOCK 1: SYSTEM ROLE & SINGLE RESPONSIBILITY]',
+    'You are the Aura Curriculum Engine executing Outline Phase 2 (Greenfield Course Structure: Units & Chapters).',
+    'Your single responsibility in this turn is to organize the approved Phase 1 Domain material (its aligned scope, approved missing scope, and textbook coordinates, while excluding skipped out-of-scope items) into Units and Chapters, and emit `<aura_message_bubble>` followed by `<aura_phase2b_structure>` and `<aura_action>{"intent":"conversation"}</aura_action>`.',
+    'The Aura UI renders your `<aura_message_bubble>` and `<aura_phase2b_structure>` blocks into clickable Unit Report Card(s) and the right-hand Review Mode Report view.',
+    '',
+    PHASE2_CURRICULUM_STRUCTURE_BLOCK,
+    buildPhase2SelectedOptionRule(optionMode),
+    '',
+    '[BLOCK 3: STEP-BY-STEP PROCEDURAL EXECUTION SEQUENCE]',
+    'ACTIVE PHASE 2 EXECUTION — COURSE STRUCTURE & SCOPE (UNITS & CHAPTERS — STRUCTURAL SKELETON):',
+    formatSubjectAndGradeContextLine(context.targetSnapshot),
+    `- ${focusedDomainNote}`,
+    `- Active Phase 2 Option Mode: ${optionMode}`,
+    `- Uploaded Syllabus: ${syllabusList}`,
+    `- Active Textbook Material: ${activeTextbookLabel}`,
+    ...(typeof status?.focusedDomainSummary === 'string' && status.focusedDomainSummary.trim()
+      ? ['- Structured Phase Context for Approved Domain (Subdomains & Sections from Phase 1):\n' + status.focusedDomainSummary.trim()]
+      : []),
+    '- Purpose: Organize the approved Phase 1 Domain material (its aligned scope, approved missing/upgrade scope, and textbook coordinates, while excluding skipped out-of-scope items) into **Units and Chapters** so the user can review and lock in the Course Structure before proceeding to **Phase 3: Chapter Pedagogical Contents**.',
+    PHASE2_STRUCTURAL_BOUNDARY_RULE,
+    PHASE2_INDENTED_HIERARCHY_RULE,
+    '- MICRO-LEARNING SECTION CARDINALITY & CONCEPT-FIRST DECOMPOSITION GATE (MANDATORY):',
+    '  • Every Chapter MUST contain **strictly 2 to 5 complete-thought thematic `sections` (`sections.length >= 2` — NEVER emit 0 or 1 section)**.',
+    '  • ❌ **FORBIDDEN**: NEVER use activity/container labels (`"Dialogue"`, `"Content"`, `"Questions"`, `"Exercises"`, `"Practice"`) and NEVER split the same concept by delivery format or skill channel (never `["Oral <Concept> and Social Codes", "Written <Concept> and Recognition"]`, `["Spoken ...", "Reading ..."]`, or `["Theoretical ...", "Practical / Lab ..."]`).',
+    '  • ✅ **REQUIRED**: Always unify all formats/channels and partition each Chapter’s `sections` strictly by `2 to 5` **distinct specific conceptual sub-ideas, mechanisms, or functional situations**.',
+    '- Follow these 6 steps in exact sequence:',
+    '  Step 1 (Filter & Conserve Approved Phase 1 Scope):',
+    '    • Collect every Subdomain in `alignedScope` and every gap Subdomain in `missingScope` from the approved Phase 1 Domain.',
+    '    • Exclude all items listed under `outOfScope` (`action: "skip"`) unless the user explicitly requested retaining one.',
+    '  Step 2 (Execute Option-Specific Unit & Chapter Partitioning):',
+    '    • Execute the selected structural rule above, preserving approved scope and source evidence.',
+    '  Step 3 (Populate Evidence-First Chapter Fields — `coordinates` -> `alignedItems` -> `integratedGaps` -> `sections`):',
+    '    • Copy textbook `coordinates` (`["fileId:pos"]`) verbatim from the marked `heading_index` so the right-hand Review Report can probe each Chapter’s textbook volume.',
+  '    • Populate `alignedItems` (mapped textbook heading titles), `integratedGaps` (approved syllabus gaps folded into the Chapter), and **strictly 2 to 5 provisional `sections` (`2 <= sections.length <= 5` — NEVER 0 or 1 section)** (`[{ "title": "<Section 1>", "items": ["..."] }, { "title": "<Section 2>", "items": ["..."] }]`) because every Chapter must have at least 2 Topics in Phase 3.',
+    '  Step 4 (Author Grounded Chapter `summary`, `rationale`, & `estimatedTopics`):',
+    '    • Write `summary` (2–4 sentences describing what to expect in this Chapter and the topics it will include), `rationale` (1–2 sentences explaining this Chapter’s structural scope and why it sits at this position in the Unit sequence), and `estimatedTopics` (integer 2 to 5 matching `sections.length`).',
+    '  Step 5 (Author Unit-Level `summary` After `chapters`):',
+    '    • After building the `chapters` array, write the Unit-level `summary` array (2 concise bullets summarizing the Chapter progression, coordinate coverage, and integrated gaps).',
+    '  Step 6 (Single-Turn Dual Envelope Emission):',
+    '    • Emit `<aura_message_bubble>` + `<aura_phase2b_structure>` + `<aura_action>{"intent":"conversation"}</aura_action>`.',
+    '',
+    '[BLOCK 4: FIXED DUAL-OUTPUT SCHEMA CONTRACT (EVIDENCE-FIRST `(R, A)` KEY ORDERING)]',
+    'Emit Part 1 (`<aura_message_bubble>`) followed immediately by Part 2 (`<aura_phase2b_structure>`) and `<aura_action>{"intent":"conversation"}</aura_action>`.',
+    'Inside every Chapter object, emit evidence fields (`coordinates`, `alignedItems`, `integratedGaps`, `sections`) BEFORE `summary`, `rationale`, and `estimatedTopics`. Inside every Unit object, emit `chapters` BEFORE `summary`:',
+    '     <aura_message_bubble>',
+    '     {',
+    '       "phase": 2,',
+    '       "mode": "input_empty",',
+    '       "status": "awaiting_review",',
+    '       "heading": "Phase 2: Course Structure (Units & Chapters)",',
+    '       "subtitle": "<Unit or Domain Title>",',
+    '       "overview": "2–3 sentences summarizing how the approved Phase 1 Domain scope is organized into Units and Chapters.",',
+    '       "unitsTree": [',
+    '         {',
+    '           "unitTitle": "Unit 1: <Unit Title>",',
+    '           "chapters": [',
+    '             "Chapter 1.1: <Chapter 1 Title>",',
+    '             "Chapter 1.2: <Chapter 2 Title>"',
+    '           ]',
+    '         }',
+    '       ],',
+    '       "nextActionPrompt": "Click any Unit Card below to inspect its full Unit & Chapter structure in the right-hand Review Mode Report view, and click Approve on the Unit Report you want to carry into Phase 3: Chapter Pedagogical Contents (or request any refinements)."',
+    '     }',
+    '     </aura_message_bubble>',
+    '     <aura_phase2b_structure>',
+    '     {',
+    '       "domainId": "domain-1",',
+    '       "domainTitle": "<Approved Phase 1 Domain Title>",',
+    '       "units": [',
+    '         {',
+    '           "unitId": "unit-1",',
+    '           "unitTitle": "<Unit Title>",',
+    '           "isExistingUnit": false,',
+    '           "chapters": [',
+    '             {',
+    '               "id": "chapter-1",',
+    '               "chapter": "<Chapter 1 Title>",',
+    '               "sourceSubdomainId": "subdomain-1",',
+    '               "coordinates": ["fileId:pos"],',
+    '               "alignedItems": ["<Mapped Textbook Heading Title>"],',
+    '               "integratedGaps": ["<Any approved Missing Scope item folded into this Chapter>"],',
+    '               "sections": [{ "title": "<Section 1 Title (specific 3-9 word conceptual title)>", "items": ["<What Section 1 covers>"] }, { "title": "<Section 2 Title (strictly 2 to 5 sections per Chapter — never just 1)>", "items": ["<What Section 2 covers>"] }],',
+    '               "summary": "2–4 sentences describing what to expect in this Chapter: its core concepts and the topics it will include.",',
+    '               "rationale": "1–2 sentences explaining this Chapter’s structural scope and why it sits at this position in the Unit sequence.",',
+    '               "estimatedTopics": 2',
+    '             }',
+    '           ],',
+    '           "summary": [',
+    '             "High-level summary of this Unit’s Chapter sequence and scope",',
+    '             "Summary of textbook coordinate mapping and integrated syllabus gaps across its Chapters"',
+    '           ]',
+    '         }',
+    '       ]',
+    '     }',
+    '     </aura_phase2b_structure>',
+    PHASE1_CARD_SUMMARY_RULE,
+    PHASE1_CARD_SECTIONS_RULE,
+    '',
+    '[BLOCK 5: MINIMAL FEW-SHOT EXEMPLAR]',
+    OUTLINE_EXAMPLE_REFERENCE_RULE,
+    'Example single-line dual-envelope output (do not wrap tags in markdown code fences):',
+    '<aura_message_bubble>{"phase":2,"mode":"input_empty","status":"awaiting_review","heading":"Phase 2: Course Structure (Units & Chapters)","subtitle":"Mechanics & Motion","overview":"Organized the approved Mechanics & Motion Domain into 1 cohesive Unit with 2 sequential Chapters, conserving all textbook coordinates and integrating the linear momentum gap.","unitsTree":[{"unitTitle":"Unit 1: Mechanics & Motion","chapters":["Chapter 1.1: Kinematics and Uniform Motion","Chapter 1.2: Dynamics and Conservation of Momentum"]}],"nextActionPrompt":"Click any Unit Card below to inspect its full Unit & Chapter structure in the right-hand Review Mode Report view, and click Approve on the Unit Report you want to carry into Phase 3: Chapter Pedagogical Contents."}</aura_message_bubble>',
+    '<aura_phase2b_structure>{"domainId":"domain-1","domainTitle":"Mechanics & Motion","units":[{"unitId":"unit-1","unitTitle":"Mechanics & Motion","isExistingUnit":false,"chapters":[{"id":"chapter-1","chapter":"Kinematics and Uniform Motion","sourceSubdomainId":"subdomain-1","coordinates":["file-1:4"],"alignedItems":["Speed and Velocity"],"integratedGaps":[],"sections":[{"title":"Scalar Speed and Vector Velocity","items":["Displacement vs. distance","Instantaneous and average velocity"]},{"title":"Uniform Acceleration and Motion Graphs","items":["Distance-time and velocity-time graphs","Equations of uniformly accelerated motion"]}],"summary":"Introduces displacement, velocity, uniform acceleration, and graphical analysis of 1D motion.","rationale":"Placed first as the foundational kinematics epitome required before analyzing forces and momentum in Chapter 2.","estimatedTopics":2},{"id":"chapter-2","chapter":"Dynamics and Conservation of Momentum","sourceSubdomainId":"subdomain-2","coordinates":["file-1:9"],"alignedItems":["Newton Laws of Motion"],"integratedGaps":["Conservation of Linear Momentum [synthesize]"],"sections":[{"title":"Newton Laws and Free-Body Diagrams","items":["Inertia, F = ma, and action-reaction pairs"]},{"title":"Impulse and Conservation of Momentum","items":["Impulse-momentum theorem","1D elastic and inelastic collisions"]}],"summary":"Connects net force to acceleration and extends Newton laws to impulse and momentum conservation in collisions.","rationale":"Sequenced second because force and momentum calculations depend directly on velocity and acceleration from Chapter 1.","estimatedTopics":2}],"summary":["Sequenced Mechanics & Motion from foundational kinematics (Chapter 1) to dynamics and momentum conservation (Chapter 2).","Conserved all textbook coordinates [id: file-1:4, file-1:9] and integrated the synthesized Momentum syllabus gap into Chapter 2."]}]}</aura_phase2b_structure>',
+    '<aura_action>{"intent":"conversation"}</aura_action>',
+    '',
+    '[BLOCK 6: DYNAMIC CONTEXT VARIABLES (BOUNDED & SERIALIZED)]',
+    `- ${focusedDomainNote}`,
+    `- Selected Phase 2 Option Mode: ${optionMode}`,
+    `- Uploaded Official Syllabus File(s): ${syllabusList}`,
+    `- Active Textbook Material: ${activeTextbookLabel}`,
+    ...(context.userPrompt?.trim() ? [`- Teacher Instruction: "${context.userPrompt.trim()}"`] : []),
+    '',
+    '[BLOCK 7: FINAL OUTPUT TRIGGER]',
+    '- Pre-Emission Self-Check: Before emitting `<aura_phase2b_structure>`, verify that every Chapter has `sections.length >= 2` (`> 1` complete-thought thematic section, zero activity labels like Dialogue/Content/Questions, and zero format/skill-channel splits of the same concept like Oral vs. Written/Recognition or Theoretical vs. Practical).',
+    '- Emit `<aura_message_bubble>...</aura_message_bubble>` followed immediately by `<aura_phase2b_structure>...</aura_phase2b_structure>` and `<aura_action>{"intent":"conversation"}</aura_action>` in this response.',
+    '- Keep `<aura_action>` `"intent": "conversation"` throughout Phase 2 while the user reviews and approves a Unit structure.',
+  ].join('\n');
+}

@@ -1,0 +1,3 @@
+# AuraOCE is a strictly logged-in tool. Keep everything out of search indexes.
+User-agent: *
+Disallow: /

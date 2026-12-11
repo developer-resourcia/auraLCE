@@ -1,0 +1,527 @@
+@custom-variant dark (&:is(.dark *));
+
+[data-engine-composer] {
+  @apply overscroll-none;
+}
+
+[data-engine-composer] textarea {
+  @apply overscroll-contain;
+}
+
+[data-engine-chat] [data-engine-scroll-region],
+[data-engine-composer] textarea {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 255 255 / 0.12) transparent;
+}
+
+[data-engine-chat] [data-engine-scroll-region]::-webkit-scrollbar,
+[data-engine-composer] textarea::-webkit-scrollbar {
+  width: 3px;
+}
+
+[data-engine-chat] [data-engine-scroll-region]::-webkit-scrollbar-track,
+[data-engine-composer] textarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+[data-engine-chat] [data-engine-scroll-region]::-webkit-scrollbar-thumb,
+[data-engine-composer] textarea::-webkit-scrollbar-thumb {
+  min-height: 40px;
+  border-block: 8px solid transparent;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.12);
+  background-clip: padding-box;
+}
+
+[data-engine-chat] [data-engine-scroll-region]::-webkit-scrollbar-thumb:hover,
+[data-engine-composer] textarea::-webkit-scrollbar-thumb:hover {
+  background-color: rgb(255 255 255 / 0.22);
+}
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #030213;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  /* The root element paints the browser "canvas" — the area behind everything,
+     including iOS overscroll bounce, the home-indicator safe area, and the
+     space revealed as Safari's bottom bar collapses. Match it to the app's
+     slate-50 shell so no white ever peeks through on iPhone. */
+  html {
+    background-color: #f8fafc; /* slate-50 */
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=' text-']), :not(:has([class^='text-'])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+html.engine-canvas,
+html.engine-canvas body,
+html.engine-canvas #root {
+  @apply bg-[#121214] [color-scheme:dark];
+}
+
+@media (max-width: 767px) {
+  html.engine-canvas,
+  html.engine-canvas body {
+    @apply h-auto min-h-svh overflow-x-clip overflow-y-visible;
+  }
+
+  html.engine-canvas [data-engine-shell] {
+    @apply relative inset-auto min-h-svh overflow-x-clip overflow-y-visible z-auto;
+    padding-top: var(--engine-header-height, 96px);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  html.engine-canvas [data-engine-flow],
+  html.engine-canvas [data-engine-scroll-region] {
+    @apply h-auto overflow-visible;
+  }
+
+  html.engine-canvas [data-engine-chat] {
+    @apply relative inset-auto;
+    padding-bottom: var(--engine-composer-height, 180px);
+  }
+
+  html.engine-canvas [aria-label="Workspace header"] {
+    @apply fixed inset-x-0 top-0 z-[60] overflow-hidden overscroll-none touch-none;
+  }
+
+  html.engine-canvas [aria-label="Mobile tab header"] {
+    @apply fixed inset-x-0 z-50 overflow-hidden overscroll-none touch-pan-x;
+    top: var(--engine-title-height, 48px);
+  }
+
+  html.engine-canvas [aria-label="Mobile contextual header"],
+  html.engine-canvas [data-engine-files-header] {
+    @apply fixed inset-x-0 z-40 overflow-hidden overscroll-none touch-none bg-[#161618];
+    top: var(--engine-header-height, 96px);
+  }
+
+  html.engine-canvas [data-engine-main][data-chat-open="true"] {
+    @apply hidden;
+  }
+
+  html.engine-canvas [data-engine-empty] {
+    @apply h-auto overflow-visible;
+    min-height: calc(100svh - var(--engine-header-height, 96px));
+  }
+
+  html.engine-canvas [data-engine-composer] {
+    @apply fixed inset-x-0 z-[35] shrink-0 overscroll-none bg-[#161618]/60;
+    bottom: var(--engine-keyboard-inset, 0px);
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+
+  html.engine-canvas [data-engine-composer]::after {
+    @apply pointer-events-none absolute inset-x-0 top-full bg-[#161618];
+    content: '';
+    height: var(--engine-keyboard-inset, 0px);
+  }
+
+  html.engine-canvas[data-engine-chat-layout="contained"] {
+    @apply h-dvh min-h-0 overflow-hidden overscroll-none;
+  }
+
+  html.engine-canvas[data-engine-chat-layout="contained"] body,
+  html.engine-canvas[data-engine-chat-layout="contained"] #root {
+    @apply h-full min-h-0 overflow-hidden overscroll-none;
+  }
+
+  html.engine-canvas[data-engine-chat-layout="contained"] [data-engine-shell] {
+    @apply h-dvh min-h-0 overflow-hidden;
+  }
+
+  html.engine-canvas[data-engine-chat-layout="contained"] [data-engine-chat] {
+    @apply fixed inset-x-0 min-h-0 overflow-hidden p-0;
+    top: var(--engine-header-height, 96px);
+    bottom: calc(var(--engine-composer-height, 180px) + var(--engine-keyboard-inset, 0px));
+  }
+
+  html.engine-canvas[data-engine-chat-layout="contained"] [data-engine-chat] > [data-engine-flow],
+  html.engine-canvas[data-engine-chat-layout="contained"] [data-engine-chat] [data-engine-message-flow] {
+    @apply h-full min-h-0 overflow-hidden;
+  }
+
+  html.engine-canvas[data-engine-chat-layout="contained"] [data-engine-chat] [data-engine-scroll-region] {
+    @apply h-full min-h-0 overflow-x-hidden overflow-y-auto overscroll-y-contain;
+  }
+
+  html.engine-canvas[data-engine-keyboard="open"] [data-engine-composer] {
+    @apply bg-[#161618];
+    padding-bottom: 0.75rem;
+  }
+
+  html.engine-canvas [data-engine-composer] textarea {
+    min-height: 48px;
+    max-height: min(200px, 25dvh, max(48px, calc(var(--engine-chat-visible-height, 100dvh) - var(--engine-header-height, 96px) - 180px)));
+  }
+
+  html.engine-canvas [data-engine-composer] button,
+  html.engine-canvas [data-engine-composer] select {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  html.engine-canvas [data-engine-composer] [data-engine-composer-menu] button {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  html.engine-canvas [data-engine-composer] select {
+    font-size: 16px;
+  }
+
+  html.engine-canvas [data-engine-chat] [data-engine-scroll-region] > :last-child {
+    scroll-margin-bottom: calc(var(--engine-composer-height, 180px) + 12px);
+  }
+
+  html.engine-canvas [data-engine-shell] button.absolute.right-5 {
+    @apply fixed;
+    margin-bottom: env(safe-area-inset-bottom);
+  }
+
+  html.engine-canvas [data-engine-shell] nav[aria-label="Outline"].absolute,
+  html.engine-canvas [data-engine-shell] button[aria-label="Close outline pane"] {
+    @apply fixed;
+  }
+
+  html.engine-canvas [data-engine-shell] nav[aria-label="Outline"].absolute {
+    @apply inset-y-0 z-[80] overscroll-contain;
+    height: 100dvh;
+    max-height: 100dvh;
+    max-width: 85vw;
+    padding-top: max(1rem, env(safe-area-inset-top));
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+
+  html.engine-canvas [data-engine-shell] button[aria-label="Close outline pane"] {
+    @apply inset-0 z-[70] touch-none backdrop-blur-md;
+  }
+
+  html.engine-canvas [data-engine-source-navigation] {
+    @apply fixed inset-y-0 left-0 z-[80] overscroll-contain;
+    height: 100dvh;
+    max-height: 100dvh;
+    max-width: 85vw;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  html.engine-canvas [data-engine-source-backdrop] {
+    @apply fixed inset-0 z-[70] touch-none backdrop-blur-md;
+  }
+
+  html.engine-canvas [data-engine-history-backdrop],
+  html.engine-canvas [data-engine-files-backdrop] {
+    @apply fixed inset-0 z-[80];
+  }
+
+  html.engine-canvas [data-engine-history-panel],
+  html.engine-canvas [data-engine-files-panel] {
+    @apply fixed inset-y-0 z-[81];
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Safe-area inset utilities — use with viewport-fit=cover */
+@layer utilities {
+  .pt-safe  { padding-top:    env(safe-area-inset-top);    }
+  .pb-safe  { padding-bottom: env(safe-area-inset-bottom); }
+  .pl-safe  { padding-left:   env(safe-area-inset-left);   }
+  .pr-safe  { padding-right:  env(safe-area-inset-right);  }
+  .mt-safe  { margin-top:     env(safe-area-inset-top);    }
+  .mb-safe  { margin-bottom:  env(safe-area-inset-bottom); }
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
+
+/* ============================================================
+   AuraOCE design tokens — single source of truth for palette.
+   Brand:  Indigo 600 → Violet 600 (gradient) for CTAs & headers.
+   Status: emerald (success), amber (in-progress), slate (pending/past),
+           rose (danger), sky (info).
+   Neutral surfaces sit on slate-50 page bg with white cards.
+   Use these tokens in new code; legacy Tailwind color classes are being
+   migrated to align with this palette.
+   ============================================================ */
+:root {
+  /* Brand */
+  --brand-50:  #EEF2FF;
+  --brand-100: #E0E7FF;
+  --brand-500: #6366F1;
+  --brand-600: #4F46E5;
+  --brand-700: #4338CA;
+  --brand-accent-500: #8B5CF6; /* violet — use only paired with brand in gradient */
+  --brand-accent-600: #7C3AED;
+  --brand-gradient: linear-gradient(135deg, var(--brand-600), var(--brand-accent-600));
+
+  /* Semantic status */
+  --status-success-50:  #ECFDF5;
+  --status-success-600: #059669;
+  --status-warning-50:  #FFFBEB;
+  --status-warning-500: #F59E0B;
+  --status-pending-100: #F1F5F9;
+  --status-pending-400: #94A3B8;
+  --status-past-500:    #64748B;
+  --status-danger-50:   #FFF1F2;
+  --status-danger-600:  #E11D48;
+  --status-info-50:     #F0F9FF;
+  --status-info-500:    #0EA5E9;
+  --status-active-500:  #14B8A6; /* teal-500  */
+  --status-danger-500:  #F43F5E; /* rose-500  */
+
+  /* Neutrals (surfaces & text) */
+  --surface-page:    #F8FAFC; /* slate-50 */
+  --surface-card:    #FFFFFF;
+  --surface-subtle:  #F1F5F9; /* slate-100 */
+  --surface-hover:   #F8FAFC;
+  --border-default:  #E2E8F0; /* slate-200 */
+  --border-subtle:   #F1F5F9; /* slate-100 */
+  --text-strong:     #0F172A; /* slate-900 */
+  --text-body:       #334155; /* slate-700 */
+  --text-muted:      #64748B; /* slate-500 */
+  --text-disabled:   #94A3B8; /* slate-400 */
+
+  /* ----------------------------------------------------------
+     shadcn base tokens, re-pointed at the semantic tokens above.
+     One change to a semantic token now ripples through every
+     design-system primitive (Button, Card, Input, Switch, ...).
+     ---------------------------------------------------------- */
+  --background:           var(--surface-card);
+  --foreground:           var(--text-strong);
+  --card:                 var(--surface-card);
+  --card-foreground:      var(--text-strong);
+  --popover:              var(--surface-card);
+  --popover-foreground:   var(--text-strong);
+  --primary:              var(--brand-600);
+  --primary-foreground:   #FFFFFF;
+  --secondary:            var(--surface-subtle);
+  --secondary-foreground: var(--text-strong);
+  --muted:                var(--surface-subtle);
+  --muted-foreground:     var(--text-muted);
+  --accent:               var(--surface-subtle);
+  --accent-foreground:    var(--text-strong);
+  --destructive:          var(--status-danger-600);
+  --destructive-foreground: #FFFFFF;
+  --border:               var(--border-default);
+  --input-background:     var(--surface-subtle);
+  --ring:                 var(--brand-600);
+
+  /* Chart palette — aligned to data-viz PALETTES used across the app
+     (indigo, violet, teal, amber, rose, sky). */
+  --chart-1: var(--brand-600);
+  --chart-2: var(--brand-accent-500);
+  --chart-3: var(--status-active-500);
+  --chart-4: var(--status-warning-500);
+  --chart-5: var(--status-danger-500);
+
+  /* Sidebar primitives */
+  --sidebar:                 var(--surface-card);
+  --sidebar-foreground:      var(--text-strong);
+  --sidebar-primary:         var(--brand-600);
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent:          var(--surface-subtle);
+  --sidebar-accent-foreground: var(--text-strong);
+  --sidebar-border:          var(--border-default);
+  --sidebar-ring:            var(--brand-600);
+}
+
+/* Prevent mobile-paint flash ("blink") on card entry:
+   - Kill the iOS/Android tap highlight that flashes when cards become interactive.
+   - Suppress any CSS transitions during the very first frame after load, so the
+     initial paint matches Motion's `initial={{opacity:0,...}}` state instead of
+     briefly showing the un-animated style.
+   - Force GPU compositing on motion-driven nodes so the first frame is opaque
+     and the fade-in starts cleanly. */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html.preload *,
+html.preload *::before,
+html.preload *::after {
+  transition: none !important;
+  animation-duration: 0s !important;
+  animation-delay: 0s !important;
+}

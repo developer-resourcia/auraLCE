@@ -1,0 +1,9 @@
+{
+  "title": "AuraLCE",
+  "description": "AI-powered content authoring for educators. Build chapter plans, lesson notes, question banks, audio narration, and interactive coursework in one engine.",
+  "language": "en",
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
